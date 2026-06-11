@@ -14,7 +14,7 @@ export const profile = {
     'Web Developer',
     'UI/UX Designer',
     'Problem Solver',
-    '',
+    'Mahasiswa Sistem Informasi',
   ],
   description:
     'Mahasiswa Teknik Informatika yang antusias dalam membangun produk digital ' +
