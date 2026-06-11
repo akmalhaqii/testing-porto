@@ -1,0 +1,23 @@
+/* =====================================================
+   animations.css
+   Semua keyframes & class animasi yang dipakai lintas
+   section. Diaktifkan oleh utils/observer.js
+   ===================================================== */
+
+/* Fade-up: initial state (sebelum masuk viewport) */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* State aktif (ditambahkan oleh IntersectionObserver) */
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger: delay per-anak untuk efek berantai */
+.fade-up:nth-child(2) { transition-delay: 0.1s; }
+.fade-up:nth-child(3) { transition-delay: 0.2s; }
+.fade-up:nth-child(4) { transition-delay: 0.3s; }
